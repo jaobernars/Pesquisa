@@ -1,0 +1,16 @@
+# PDFs de livros e artigos ficam só no computador (direitos autorais)
+Referências Bibliográficas/**/*.pdf
+Referências Bibliográficas/**/*.PDF
+
+# Arquivos auxiliares do LaTeX
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
