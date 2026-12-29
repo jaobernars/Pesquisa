@@ -8,9 +8,9 @@ As convenções vêm do artigo em `Apoio/artigo.tex` e valem para o TCC inteiro.
 |---|---|
 | Assinatura | $(-,+,+,+)$ |
 | Índices | Gregos de 0 a 3 e latinos de 1 a 3. Na mecânica com vínculos, $i, j, k$ numeram as coordenadas generalizadas |
-| Riemann | $R^\rho{}_{\sigma\mu\nu} = \partial_\mu\Gamma^\rho{}_{\nu\sigma} - \partial_\nu\Gamma^\rho{}_{\mu\sigma} + \Gamma^\rho{}_{\mu\lambda}\Gamma^\lambda{}_{\nu\sigma} - \Gamma^\rho{}_{\nu\lambda}\Gamma^\lambda{}_{\mu\sigma}$ |
+| Riemann | $`R^\rho{}_{\sigma\mu\nu} = \partial_\mu\Gamma^\rho{}_{\nu\sigma} - \partial_\nu\Gamma^\rho{}_{\mu\sigma} + \Gamma^\rho{}_{\mu\lambda}\Gamma^\lambda{}_{\nu\sigma} - \Gamma^\rho{}_{\nu\lambda}\Gamma^\lambda{}_{\mu\sigma}`$ |
 | Ricci | $R_{\mu\nu} = R^\lambda{}_{\mu\lambda\nu}$ |
-| Curvatura extrínseca | Sinal de Wald, oposto ao de Misner, Thorne e Wheeler: $K_{ij} = \frac{1}{2}\mathcal{L}_n h_{ij}$ |
+| Curvatura extrínseca | Sinal de Wald, oposto ao de Misner, Thorne e Wheeler: $`K_{ij} = \frac{1}{2}\mathcal{L}_n h_{ij}`$ |
 | Momento conjugado | $\pi^{ij} = \frac{\sqrt h}{16\pi G}(K^{ij} - h^{ij}K)$ |
 | Parêntese de Poisson | $\lbrace h_{ij}(\mathbf{x}), \pi^{kl}(\mathbf{y})\rbrace = \delta^{(k}_i\delta^{l)}_j \delta^3(\mathbf{x} - \mathbf{y})$ |
 | Unidades | $c = 1$ na gravitação, com $G$ explícito. SI no eletromagnetismo |
