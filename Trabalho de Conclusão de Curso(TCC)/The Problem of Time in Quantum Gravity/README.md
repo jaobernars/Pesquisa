@@ -52,7 +52,7 @@ Há diferentes propostas para recuperar uma noção de tempo. Algumas escolhem u
 
 1. Estudar a mecânica dos sistemas com vínculos e o algoritmo de Dirac, incluindo a classificação dos vínculos em primeira e segunda classe.
 2. Deduzir a decomposição 3+1 do espaço-tempo e escrever a ação de Einstein-Hilbert em termos da 3-métrica, do lapso, do deslocamento e da curvatura extrínseca.
-3. Obter a hamiltoniana ADM e os vínculos hamiltoniano e de difeomorfismo, e interpretar a condição $H \approx 0$ para seções espaciais fechadas.
+3. Obter a hamiltoniana ADM e os vínculos hamiltoniano e de difeomorfismo, e interpretar a condição $H_{GR} \approx 0$ para seções espaciais fechadas.
 4. Formular a equação de Wheeler-DeWitt a partir da quantização canônica e discutir como ela leva ao Problema do Tempo.
 5. Descrever a superfície de vínculo como um espaço pré-simplético e analisar a escolha de variáveis temporais a partir da sua folheação característica.
 6. Revisar criticamente a literatura sobre o tema, distinguindo resultados estabelecidos de propostas ainda em discussão.
@@ -85,7 +85,7 @@ $$K_{ij} = \frac{1}{2N}\left(\dot h_{ij} - D_i N_j - D_j N_i\right)$$
 
 Com a equação de Gauss-Codazzi e o cancelamento dos termos de bordo, a ação de Einstein-Hilbert assume a forma ADM, em que ${}^{(3)}R$ é a curvatura escalar da fatia:
 
-$$S_{ADM} = \frac{1}{16\pi G}\int dt\, d^3x\, N\sqrt{h}\left(K_{ij}K^{ij} - K^2 + {}^{(3)}R\right)$$
+$$S_{ADM} = \frac{1}{16\pi G}\int dt d^3x N\sqrt{h}\left(K_{ij}K^{ij} - K^2 + {}^{(3)}R\right)$$
 
 ### 3. O Formalismo ADM e os Vínculos da Gravitação
 
@@ -95,7 +95,7 @@ $$\pi^{ij} = \frac{\sqrt{h}}{16\pi G}\left(K^{ij} - h^{ij}K\right)$$
 
 O lapso e o deslocamento não têm velocidades na ação. Os seus momentos são os vínculos primários da teoria, e a preservação desses vínculos leva aos secundários: o **vínculo hamiltoniano** e o **vínculo de difeomorfismo**,
 
-$$\mathcal{H} = 16\pi G\, G_{ijkl}\,\pi^{ij}\pi^{kl} - \frac{\sqrt{h}}{16\pi G}\,{}^{(3)}R \approx 0, \qquad \mathcal{H}_i = -2h_{ik}D_j\pi^{jk} \approx 0$$
+$$\mathcal{H} = 16\pi G G_{ijkl} \pi^{ij}\pi^{kl} - \frac{\sqrt{h}}{16\pi G} {}^{(3)}R \approx 0, \qquad \mathcal{H}_i = -2h_{ik}D_j\pi^{jk} \approx 0$$
 
 em que $G_{ijkl}$ é a supermétrica de DeWitt:
 
@@ -103,7 +103,7 @@ $$G_{ijkl} = \frac{1}{2\sqrt{h}}\left(h_{ik}h_{jl} + h_{il}h_{jk} - h_{ij}h_{kl}
 
 Para $\Sigma$ fechada, a hamiltoniana é uma combinação desses vínculos:
 
-$$H = \int_\Sigma d^3x\left(N\mathcal{H} + N^i\mathcal{H}_i\right) \approx 0$$
+$$H_{GR} = \int_\Sigma d^3x\left(N\mathcal{H} + N^i\mathcal{H}_i\right) \approx 0$$
 
 Isso não quer dizer que nada evolui. Quer dizer que a evolução entre fatias é gerada pelos próprios vínculos e que o lapso, que é arbitrário, apenas determina qual folheação da mesma solução é usada. Se $\Sigma$ for assintoticamente plana, é preciso acrescentar um termo de superfície ligado à energia ADM, e a hamiltoniana em geral deixa de se anular (Regge e Teitelboim, 1974).
 
@@ -115,7 +115,7 @@ $$\hat\pi^{ij} = -i\hbar\frac{\delta}{\delta h_{ij}}$$
 
 e os vínculos passam a ser condições sobre o estado. O vínculo de difeomorfismo exige que $\Psi$ não mude sob difeomorfismos espaciais ligados à identidade. O vínculo hamiltoniano dá a equação de Wheeler-DeWitt (DeWitt, 1967):
 
-$$\left(-16\pi G\hbar^2\, G_{ijkl}\frac{\delta^2}{\delta h_{ij}\,\delta h_{kl}} - \frac{\sqrt{h}}{16\pi G}\,{}^{(3)}R\right)\Psi[h_{ij}] = 0$$
+$$\left(-16\pi G\hbar^2 G_{ijkl}\frac{\delta^2}{\delta h_{ij} \delta h_{kl}} - \frac{\sqrt{h}}{16\pi G} {}^{(3)}R\right)\Psi[h_{ij}] = 0$$
 
 A expressão é formal: falta escolher a ordenação dos operadores e dar sentido ao produto de duas derivadas funcionais no mesmo ponto. Mesmo assim, ela mostra a dificuldade central. Na equação de Schrödinger, a hamiltoniana gera a evolução em um tempo $t$ dado de fora. Aqui, o estado físico é anulado pelos vínculos e nenhum $t$ aparece. O Problema do Tempo reúne várias questões ligadas a esse fato:
 
@@ -127,7 +127,7 @@ A expressão é formal: falta escolher a ordenação dos operadores e dar sentid
 
 O espaço de fase tem uma forma simplética $\Omega$, que é fechada e não degenerada. A sua restrição $\omega$ à superfície de vínculo $\mathcal{C}$ continua fechada, mas pode ser degenerada. Quando o posto é constante, $(\mathcal{C}, \omega)$ é um **espaço pré-simplético**, e as direções degeneradas formam o núcleo
 
-$$\ker\omega = \left\lbrace X \in T\mathcal{C} \;:\; \iota_X\omega = 0 \right\rbrace$$
+$$\ker\omega = \left\lbrace X \in T\mathcal{C} \mid \iota_X\omega = 0 \right\rbrace$$
 
 Como $d\omega = 0$, esse núcleo é integrável, e as suas folhas formam a **folheação característica** de $\mathcal{C}$. Se todos os vínculos são de primeira classe, as folhas são as órbitas geradas por eles.
 

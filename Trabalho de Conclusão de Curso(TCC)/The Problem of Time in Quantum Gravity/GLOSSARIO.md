@@ -12,7 +12,7 @@ As convenções vêm do artigo em `Apoio/artigo.tex` e valem para o TCC inteiro.
 | Ricci | $R_{\mu\nu} = R^\lambda{}_{\mu\lambda\nu}$ |
 | Curvatura extrínseca | Sinal de Wald, oposto ao de Misner, Thorne e Wheeler: $K_{ij} = \frac{1}{2}\mathcal{L}_n h_{ij}$ |
 | Momento conjugado | $\pi^{ij} = \frac{\sqrt h}{16\pi G}(K^{ij} - h^{ij}K)$ |
-| Parêntese de Poisson | $\{h_{ij}(\mathbf{x}), \pi^{kl}(\mathbf{y})\} = \delta^{(k}_i\delta^{l)}_j\,\delta^3(\mathbf{x} - \mathbf{y})$ |
+| Parêntese de Poisson | $\lbrace h_{ij}(\mathbf{x}), \pi^{kl}(\mathbf{y})\rbrace = \delta^{(k}_i\delta^{l)}_j \delta^3(\mathbf{x} - \mathbf{y})$ |
 | Unidades | $c = 1$ na gravitação, com $G$ explícito. SI no eletromagnetismo |
 | Seção espacial | $\Sigma$ fechada, isto é, compacta e sem bordo, salvo indicação contrária |
 
