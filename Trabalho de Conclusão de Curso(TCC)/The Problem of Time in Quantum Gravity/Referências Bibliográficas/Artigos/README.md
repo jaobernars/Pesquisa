@@ -15,3 +15,17 @@
 [8] YORK, J. W. Role of conformal three-geometry in the dynamics of gravitation. **Physical Review Letters**, [s. l.], v. 28, n. 16, p. 1082-1085, 1972. DOI: 10.1103/PhysRevLett.28.1082.
 
 [9] REGGE, T.; TEITELBOIM, C. Role of surface integrals in the Hamiltonian formulation of general relativity. **Annals of Physics**, [s. l.], v. 88, n. 1, p. 286-318, 1974. DOI: 10.1016/0003-4916(74)90404-7.
+
+[10] EGUCHI, T.; GILKEY, P. B.; HANSON, A. J. Gravitation, gauge theories and differential geometry. **Physics Reports**, [s. l.], v. 66, n. 6, p. 213-393, 1980. DOI: 10.1016/0370-1573(80)90130-1.
+
+[11] ISHAM, C. J. Canonical quantum gravity and the problem of time. In: IBORT, L. A.; RODRÍGUEZ, M. A. (ed.). **Integrable systems, quantum groups, and quantum field theories**. Dordrecht: Springer, 1993. p. 157-287. DOI: 10.1007/978-94-011-1980-1_6. arXiv: gr-qc/9210011.
+
+[12] KIEFER, C. **Does time exist in quantum gravity?** [S. l.], 2009. arXiv: 0909.3767.
+
+[13] ANDERSON, E. Problem of time in quantum gravity. **Annalen der Physik**, [s. l.], v. 524, n. 12, p. 757-786, 2012. DOI: 10.1002/andp.201200147. arXiv: 1206.2403.
+
+[14] KIEFER, C. Conceptual problems in quantum gravity and quantum cosmology. **ISRN Mathematical Physics**, [s. l.], v. 2013, p. 1-17, 2013. DOI: 10.1155/2013/509316. arXiv: 1401.3578.
+
+[15] MUZAMMIL, M. **Canonical formulation of general relativity**. [S. l.], 2019. Preprint, ResearchGate.
+
+[16] MAŁKIEWICZ, P.; PETER, P.; VITENTI, S. D. P. Quantum empty Bianchi I spacetime with internal time. **Physical Review D**, [s. l.], v. 101, n. 4, art. 046012, 2020. DOI: 10.1103/PhysRevD.101.046012.

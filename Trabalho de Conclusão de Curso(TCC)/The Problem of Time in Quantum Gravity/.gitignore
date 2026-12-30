@@ -1,6 +1,8 @@
 # PDFs de livros e artigos ficam só no computador (direitos autorais)
 Referências Bibliográficas/**/*.pdf
 Referências Bibliográficas/**/*.PDF
+Referências Bibliográficas/**/*.epub
+Referências Bibliográficas/**/*.djvu
 
 # Arquivos auxiliares do LaTeX
 *.aux
